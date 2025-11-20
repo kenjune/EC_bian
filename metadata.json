@@ -1,0 +1,5 @@
+{
+  "name": "Rakuten Market Analyzer",
+  "description": "一个基于React的电商选品与数据分析工具，利用乐天市场API分析商品趋势、价格分布及用户评价，助力精准选品。",
+  "requestFramePermissions": []
+}
